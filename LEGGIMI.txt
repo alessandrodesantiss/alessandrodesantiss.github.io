@@ -1,0 +1,44 @@
+PORTFOLIO FOTOGRAFICO - COME PUBBLICARLO SU GITHUB PAGES
+
+File:
+  index.html     home
+  progetto.html  pagina progetto (duplicala per ogni lavoro)
+  about.html     chi sei e contatti
+  style.css      stile condiviso (colori, font, layout)
+  images/        crea tu questa cartella e metti le tue foto
+
+1. Crea un account su github.com (gratis). Il nome utente diventa l'indirizzo:
+   se ti chiami "alessandrodesantis" il sito sarà alessandrodesantis.github.io
+
+2. Crea un nuovo repository pubblico chiamato esattamente
+   NOMEUTENTE.github.io   (sostituisci NOMEUTENTE con il tuo nome utente)
+
+3. Nel repository: "Add file" > "Upload files", trascina questi file e la
+   cartella images, poi "Commit changes".
+
+4. In Settings > Pages controlla che la sorgente sia il branch "main" e la
+   cartella "/ (root)". Dopo uno o due minuti il sito è online.
+
+COME METTERE LE FOTO
+  - Copia le foto nella cartella images/ (meglio JPG, lato lungo circa 2000 px,
+    sotto 500 KB ciascuna).
+  - Nei file HTML sostituisci il testo del riquadro con un tag immagine, per esempio:
+      <div class="ph">Foto di copertina</div>
+    diventa
+      <div class="ph"><img src="images/festival-copertina.jpg" alt="Descrizione della foto"></div>
+  - Scrivi sempre l'attributo alt: aiuta chi non vede le immagini e Google.
+
+COME AGGIUNGERE UN PROGETTO
+  - Duplica progetto.html e rinominalo (per esempio festival-2025.html).
+  - Nella home copia un blocco <a class="card"> e cambia href, titolo e foto.
+
+DOMINIO COL TUO NOME
+  - Registra il dominio (per esempio alessandrodesantis.it) presso un registrar.
+  - In GitHub: Settings > Pages > Custom domain, scrivi il dominio.
+  - Nel pannello del registrar aggiungi i record DNS indicati dalla guida di
+    GitHub Pages, poi attiva "Enforce HTTPS".
+
+FARSI TROVARE SU GOOGLE
+  - Il nome vero nel titolo e nella descrizione di ogni pagina (tag <title> e meta description).
+  - Registra il sito su Google Search Console e invia l'indirizzo.
+  - Ci vogliono alcuni giorni o settimane perché compaia cercando il tuo nome.
