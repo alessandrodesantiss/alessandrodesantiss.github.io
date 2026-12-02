@@ -151,6 +151,9 @@ main { flex: 1; }
 .gallery .ph.r23 { aspect-ratio: 2 / 3; }
 .gallery .ph.r32 { aspect-ratio: 3 / 2; }
 .gallery .ph.r45 { aspect-ratio: 4 / 5; }
+/* Foto vera nella galleria: mantiene le sue proporzioni, senza ritaglio */
+.gallery .ph:has(img) { aspect-ratio: auto; display: block; }
+.gallery .ph img, .gallery > img { width: 100%; height: auto; object-fit: contain; }
 
 .pager {
   display: flex;
