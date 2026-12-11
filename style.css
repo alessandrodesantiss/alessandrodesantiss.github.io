@@ -208,4 +208,4 @@ main { flex: 1; }
 }
   .hero { text-align: left; }
 .hero h1 span { display: block; }
-.hero h1 .n2 { padding-left: 14vw; }
+.hero h1 .n2 { padding-left:1.45em; }
