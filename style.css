@@ -210,3 +210,19 @@ main { flex: 1; }
 .hero h1 span { display: block; }
 .hero h1 .n2 { padding-left:1.45em; }
 .home-top { justify-content: flex-start; }
+/* Menu verticale a destra (solo schermi larghi) */
+@media (min-width: 900px) {
+  .wrap { padding-right: 160px; }
+  .home-top { padding-top: 0; }
+  .nav {
+    position: fixed;
+    top: 50%;
+    right: max(24px, 3vw);
+    transform: translateY(-50%);
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+    text-align: right;
+    z-index: 10;
+  }
+}
