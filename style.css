@@ -245,9 +245,9 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background: url("images/texture-home.webp") center / cover no-repeat;
-  opacity: 0.5;
+  opacity: 0.35;
 }
 body:has(.about)::before {
   background-image: url("images/texture-about.webp");
-  opacity: 0.85;
+  opacity: 0.95;
 }
