@@ -237,3 +237,13 @@ main { flex: 1; }
     }
   }
 }
+/* Texture di vetro rotto sullo sfondo */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("images/vetro.svg") center / cover no-repeat;
+  opacity: 0.7;
+}
