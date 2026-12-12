@@ -216,13 +216,24 @@ main { flex: 1; }
   .home-top { padding-top: 0; }
   .nav {
     position: fixed;
-    top: 50%;
+    top: 96px;
     right: max(24px, 3vw);
-    transform: translateY(-50%);
     flex-direction: column;
     align-items: flex-end;
     gap: 14px;
     text-align: right;
     z-index: 10;
+  }
+}
+
+/* Il menu sale con la pagina e si ferma in alto (dove il browser lo supporta) */
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 900px) {
+    @keyframes menu-sale { to { top: 32px; } }
+    .nav {
+      animation: menu-sale linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 64px;
+    }
   }
 }
